@@ -1,1 +1,29 @@
-![image](https://user-images.githubusercontent.com/53516925/206006325-11000280-b14f-461b-a9e6-eb1a4773033f.png)
+# Hospital-MANAGEMENT SYSTEM
+__There are 5 Major Entities__<br>
+1.Patient<br>
+2.Employee<br>
+3.Bill<br>
+4.Room<br>
+5.LabTest
+<br><br>
+<br>
+# REQUIREMENTS
+ <br>C#
+ <br><br>
+# FUNCTIONS (ROLE) OF EACH MAJOR ENTITY<br>
+* **Employee**<br>
+-The employees here are Doctors and Nurse<br>
+-The Doctors prescribe drugs based on their speciality <br>
+-The Nurse takes care of the patient daily and serve as health support<br>
+-The Nurse assists the Doctors <br>
+* **Bill**<br>
+-Keeps the details about the financial aspects of the Patient regarding the treatement or drugs<br>
+* **Room**<br>
+-The room is the entity that contains the patient<br>
+-Serve as reference to find a patient<br>
+* **LabTest**<br>
+-Describes the situation of the Patient<br>
+* **Patient**<br>
+-The major entity that has a relationship with all entities present<br><br>
+# E-R Diagram
+<br>
